@@ -1,0 +1,8 @@
+fastapi==0.162.0
+pydantic==2.14.2
+uvicorn==0.54.0
+Pillow>=11,<13
+playwright>=1.58,<2
+python-multipart>=0.0.20,<1
+httpx==0.28.1
+
